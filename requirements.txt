@@ -1,0 +1,5 @@
+robotframework==7.0.1
+robotframework-seleniumlibrary==6.2.0
+webdriver-manager==4.0.1
+
+# Note: After installing, Chrome/Firefox drivers will be managed automatically by webdriver-manager
